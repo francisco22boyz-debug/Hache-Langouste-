@@ -10,7 +10,7 @@ Fournisseur de langoustes fraîches à Madagascar
 ## Contact
 
 Téléphone: +261 32 07 233 65
-WhatsApp: https://wa.me/261320723365
+WhatsApp: https://téléphone 261320723365
 
 ## Fonctionnalités
 
